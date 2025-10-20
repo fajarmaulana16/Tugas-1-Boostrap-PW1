@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMK YADIKA</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    /* Heading Utama */
+    header {
+      background-color: #ffd700;
+      color: #002d62;
+      text-align: center;
+      padding: 15px 0;
+      font-weight: 700;
+      font-size: 1.5rem;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #002d62;
+    }
+    .navbar-brand, .nav-link {
+      color: white !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    .nav-link:hover {
+      color: #ffd700 !important;
+    }
+
+    /* Hero */
+    .hero {
+      background: url('smk yadika foto.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.25);
+    }
+    .hero h1, .hero p, .hero a {
+      position: relative;
+      z-index: 1;
+    }
+    .hero h1 {
+      font-weight: 700;
+    }
+
+    /* Tentang Sekolah */
+    .about {
+      padding: 80px 20px;
+      background-color: #ffffff;
+    }
+    .about h2 {
+      color: #002d62;
+      font-weight: 700;
+    }
+    .about p {
+      font-size: 1.1rem;
+      color: #555;
+      line-height: 1.8;
+    }
+
+    /* Konten */
+    .content {
+      padding: 60px 20px;
+    }
+    .card {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card-title {
+      font-weight: 600;
+      color: #002d62;
+    }
+    .btn-learn {
+      background-color: #ffd700;
+      border: none;
+      color: #002d62;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+    .btn-learn:hover {
+      background-color: #002d62;
+      color: #fff;
+    }
+
+    /* Galeri */
+    .gallery {
+      background-color: #f1f5f9;
+      padding: 70px 20px;
+    }
+    .gallery h2 {
+      color: #002d62;
+      font-weight: 700;
+      margin-bottom: 40px;
+    }
+    .gallery img {
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #002d62;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Heading Utama -->
+  <header>
+    <h1>Website Resmi SMK YADIKA TANJUNGSARI</h1>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">SMK YADIKA TANJUNGSARI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Selamat Datang di SMK YADIKA TANJUNGSARI</h1>
+      <p class="lead mb-4">Sekolah kekinian buat kamu yang pengen upgrade skill, bukan cuma hafalan teori. Yuk, siap-siap jadi generasi digital yang kreatif dan inovatif!</p>
+      <a href="#about" class="btn btn-learn btn-lg">Jelajahi SMK YADIKA TANJUNGSARI!</a>
+    </div>
+  </section>
+
+  <!-- Tentang Sekolah -->
+  <section class="about" id="about">
+    <div class="container text-center">
+      <h2 class="mb-4">Tentang SMK YADIKA TANJUNGSARI</h2>
+      <p>SMK YADIKA adalah sekolah yang fokus membentuk generasi muda siap kerja, siap kuliah, dan siap wirausaha.  
+      Kami gak cuma ngajarin teori, tapi juga praktik nyata yang relevan dengan kebutuhan industri.  
+      Di sini, kamu bakal belajar dengan fasilitas modern, guru keren, dan komunitas yang suportif banget.  
+      Pokoknya, belajar di YADIKA itu gak ngebosenin, malah bikin semangat tiap hari! 💪</p>
+    </div>
+  </section>
+
+  <!-- Konten -->
+  <div class="container content text-center">
+    <h2 class="mb-5 fw-bold text-primary">Aktivitas & Program Keren di SMK YADIKA 🎓</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://smkyadikasumedang.sch.id/wp-content/uploads/2022/10/kepsek.jpg" class="card-img-top rounded-top-3" alt="Kepala Sekolah">
+          <div class="card-body">
+            <h5 class="card-title">Sambutan Kepala Sekolah</h5>
+            <p class="card-text">“Di SMK YADIKA TANJUNGSARI, kita belajar bukan cuma buat nilai, tapi buat masa depan. Saatnya kamu jadi generasi yang berani berkarya!”</p>
+            <a href="#" class="btn btn-learn mt-2">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://smkyadikasumedang.sch.id/wp-content/uploads/2022/10/teaching.jpg" class="card-img-top rounded-top-3" alt="Program Keahlian">
+          <div class="card-body">
+            <h5 class="card-title">Program Keahlian</h5>
+            <p class="card-text">Mulai dari RPL, TKJ, sampai DKV — semua jurusan disiapkan biar kamu gak cuma siap kerja, tapi juga siap jadi kreator digital masa depan 💻</p>
+            <a href="#" class="btn btn-learn mt-2">Lihat Jurusan</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100">
+          <img src="https://smkyadikasumedang.sch.id/wp-content/uploads/2022/10/students.jpg" class="card-img-top rounded-top-3" alt="Kegiatan Siswa">
+          <div class="card-body">
+            <h5 class="card-title">Kegiatan Seru</h5>
+            <p class="card-text">Dari event seru, lomba, sampe proyek digital — semua bisa kamu ikuti buat ngembangin skill dan nunjukin bakat kamu 🎉</p>
+            <a href="#" class="btn btn-learn mt-2">Lihat Kegiatan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Galeri -->
+  <section class="gallery" id="gallery">
+    <div class="container text-center">
+      <h2>Galeri Foto Siswa 📸</h2>
+      <div class="row g-3">
+        <div class="col-md-3 col-6">
+          <img src="https://smkyadikasumedang.sch.id/wp-content/uploads/2022/10/kelas.jpg" alt="Kelas" class="img-fluid">
+        </div>
+        <div class="col-md-3 col-6">
+          <img src="https://smkyadikasumedang.sch.id/wp-content/uploads/2022/10/lab.jpg" alt="Lab Komputer" class="img-fluid">
+        </div>
+        <div class="col-md-3 col-6">
+          <img src="https://smkyadikasumedang.sch.id/wp-content/uploads/2022/10/lomba.jpg" alt="Lomba" class="img-fluid">
+        </div>
+        <div class="col-md-3 col-6">
+          <img src="https://smkyadikasumedang.sch.id/wp-content/uploads/2022/10/upacara.jpg" alt="Upacara" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SMK YADIKA | Dibuat dengan semangat muda & kreativitas tanpa batas 💡</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
